@@ -1,0 +1,36 @@
+---
+import Base from '../../layouts/Base.astro';
+import Bi from '../../components/Bi.astro';
+import { getCollection, render } from 'astro:content';
+import { marked } from 'marked';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('posts', ({ data }) => !data.draft);
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+
+const { post } = Astro.props;
+const d = post.data;
+const { Content } = await render(post);
+const bodyEn = d.body_en ? await marked.parse(d.body_en) : '';
+const date = d.date.toLocaleDateString('vi-VN', { day: '2-digit', month: '2-digit', year: 'numeric' });
+---
+<Base title={`${d.title} · Vietnamese Culinary R&D Club`} description={d.summary || undefined} image={d.cover || undefined} solidHeader>
+  <article class="section page-top post">
+    <div class="container post-inner">
+      <a href="/bai-viet/" class="back-link" data-en="← All posts">← Tất cả bài viết</a>
+      <p class="eyebrow">{date}</p>
+      <Bi as="h1" class="page-title" vi={d.title} en={d.title_en} />
+      {d.summary && <Bi as="p" class="post-lead" vi={d.summary} en={d.summary_en} />}
+      {d.cover && <img class="post-cover" src={d.cover} alt="" />}
+      {bodyEn ? (
+        <>
+          <div class="prose" data-only="vi"><Content /></div>
+          <div class="prose" data-only="en" set:html={bodyEn} />
+        </>
+      ) : (
+        <div class="prose"><Content /></div>
+      )}
+    </div>
+  </article>
+</Base>

@@ -1,0 +1,246 @@
+---
+// Trang chủ: toàn bộ chữ và ảnh lấy từ src/content/site/home.json
+// (sửa qua trang quản trị /admin → "Trang chủ").
+import Base from '../layouts/Base.astro';
+import Bi from '../components/Bi.astro';
+import BiParas from '../components/BiParas.astro';
+import PostCard from '../components/PostCard.astro';
+import home from '../content/site/home.json';
+import { getCollection } from 'astro:content';
+
+const { hero, about, stats, pillars, community, activities, why, gallery, partners, sweden, contact } = home;
+const latest = (await getCollection('posts', ({ data }) => !data.draft))
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf())
+  .slice(0, 3);
+const pad = (n: number) => String(n + 1).padStart(2, '0');
+const roman = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
+---
+<Base>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class={`hero-bg${hero.image ? ' has-image' : ''}`} aria-hidden="true"
+       style={hero.image ? `--hero-img: url('${hero.image}')` : undefined}></div>
+  <div class="container hero-inner">
+    <img class="hero-logo reveal" src="/assets/logo.jpg" alt="">
+    <p class="tagline reveal">{hero.tagline}</p>
+    <Bi as="h1" class="reveal" vi={hero.title} en={hero.title_en} />
+    <Bi as="p" class="hero-sub reveal" vi={hero.subtitle} en={hero.subtitle_en} />
+    <div class="hero-cta reveal">
+      <a href="#join" class="btn btn-gold" data-en="Become a member">Trở thành thành viên</a>
+      <a href="#about" class="btn btn-ghost" data-en="Discover the club">Khám phá câu lạc bộ</a>
+    </div>
+  </div>
+  <a href="#about" class="scroll-cue" aria-label="Scroll"><span></span></a>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section about" id="about">
+  <div class="container split">
+    <div class="split-media reveal">
+      <div class="media-frame"><img src={about.image || '/assets/logo.jpg'} alt=""></div>
+      <div class="media-badge"><strong>VN</strong><span>×</span><strong>SE</strong></div>
+    </div>
+    <div class="split-text reveal">
+      <p class="eyebrow" data-en="About the club">Về câu lạc bộ</p>
+      <Bi as="h2" vi={about.title} en={about.title_en} />
+      <BiParas vi={about.text} en={about.text_en} />
+      <a href="#mission" class="text-link" data-en="Our mission →">Sứ mệnh của chúng tôi →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section class="stats">
+  <div class="container stats-grid">
+    {stats.map((s) => (
+      <div class="stat reveal">
+        <strong data-count={/^\d+$/.test(s.value) ? s.value : undefined}>{s.value}</strong>
+        <Bi vi={s.label} en={s.label_en} />
+      </div>
+    ))}
+  </div>
+</section>
+
+<!-- ============ MISSION ============ -->
+<section class="section mission" id="mission">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow" data-en="Our mission">Sứ mệnh</p>
+      <h2 data-en="Our pillars">Các trụ cột hoạt động</h2>
+      <div class="divider"><span></span></div>
+    </div>
+    <div class="pillars">
+      {pillars.map((p, i) => (
+        <article class="pillar reveal">
+          <span class="pillar-num">{pad(i)}</span>
+          <Bi as="h3" vi={p.title} en={p.title_en} />
+          <Bi as="p" vi={p.text} en={p.text_en} />
+        </article>
+      ))}
+      <article class="pillar pillar-cta reveal">
+        <img src="/assets/logo.jpg" alt="">
+        <p class="pillar-quote">“Tradition meets Innovation”</p>
+        <a href="#join" class="btn btn-gold btn-sm" data-en="Join the journey">Đồng hành cùng chúng tôi</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ COMMUNITY ============ -->
+<section class="section community" id="community">
+  <div class="community-bg" aria-hidden="true"></div>
+  <div class="container community-inner">
+    <div class="section-head light reveal">
+      <p class="eyebrow" data-en="Who we connect">Chúng tôi kết nối</p>
+      <Bi as="h2" vi={community.title} en={community.title_en} />
+      <Bi as="p" class="lead" vi={community.lead} en={community.lead_en} />
+    </div>
+    <ul class="chips reveal">
+      {community.groups.map((g) => <Bi as="li" vi={g.name} en={g.name_en} />)}
+    </ul>
+    <a href="#join" class="btn btn-gold reveal" data-en="Become a member">Trở thành thành viên</a>
+  </div>
+</section>
+
+<!-- ============ ACTIVITIES ============ -->
+<section class="section activities" id="activities">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow" data-en="What we do">Hoạt động</p>
+      <h2 data-en="Programmes &amp; events">Chương trình &amp; sự kiện</h2>
+      <div class="divider"><span></span></div>
+    </div>
+    <div class="cards">
+      {activities.map((a, i) => (
+        <article class="card reveal">
+          <div class={`card-media tone-${(i % 3) + 1}`}>
+            {a.image ? <img src={a.image} alt={a.title} loading="lazy" /> : <span>{a.label}</span>}
+          </div>
+          <div class="card-body">
+            <Bi as="p" class="card-tag" vi={a.tag} en={a.tag_en} />
+            <Bi as="h3" vi={a.title} en={a.title_en} />
+            <Bi as="p" vi={a.text} en={a.text_en} />
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY JOIN ============ -->
+<section class="section why" id="join">
+  <div class="container split why-split">
+    <div class="split-text reveal">
+      <p class="eyebrow" data-en="Membership">Thành viên</p>
+      <Bi as="h2" vi={why.title} en={why.title_en} />
+      <Bi as="p" vi={why.intro} en={why.intro_en} />
+      <a href="#contact" class="btn btn-green" data-en="Register your interest">Đăng ký quan tâm</a>
+    </div>
+    <ol class="why-list">
+      {why.items.map((it, i) => (
+        <li class="reveal"><span>{pad(i)}</span><Bi as="p" vi={it.text} en={it.text_en} /></li>
+      ))}
+    </ol>
+  </div>
+</section>
+
+<!-- ============ NEWS ============ -->
+{latest.length > 0 && (
+<section class="section news" id="news">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow" data-en="News">Bài viết</p>
+      <h2 data-en="Latest from the club">Tin mới từ câu lạc bộ</h2>
+      <div class="divider"><span></span></div>
+    </div>
+    <div class="cards">
+      {latest.map((post, i) => <PostCard post={post} index={i} />)}
+    </div>
+    <div class="center reveal"><a href="/bai-viet/" class="btn btn-green" data-en="All posts">Xem tất cả bài viết</a></div>
+  </div>
+</section>
+)}
+
+<!-- ============ GALLERY ============ -->
+<section class="section gallery">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow" data-en="Flavours of Vietnam">Hương vị Việt</p>
+      <h2 data-en="Moments at our table">Khoảnh khắc bên bàn ăn</h2>
+      <div class="divider"><span></span></div>
+    </div>
+    <div class="mosaic">
+      {gallery.map((g, i) => (
+        <div class={`tile t${(i % 7) + 1} reveal`}>
+          {g.image && <img src={g.image} alt={g.name} loading="lazy" />}
+          <span>{g.name}</span>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+
+<!-- ============ PARTNERS ============ -->
+<section class="section partners" id="partners">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="eyebrow" data-en="Partnerships">Hợp tác</p>
+      <h2 data-en="Grow with us">Cùng nhau phát triển</h2>
+      <div class="divider"><span></span></div>
+    </div>
+    <div class="partner-grid">
+      {partners.map((p, i) => (
+        <article class="partner reveal">
+          <span class="roman">{roman[i] ?? i + 1}</span>
+          <Bi as="h3" vi={p.title} en={p.title_en} />
+          <Bi as="p" vi={p.text} en={p.text_en} />
+        </article>
+      ))}
+    </div>
+    <div class="center reveal"><a href="#contact" class="btn btn-green" data-en="Become a partner">Trở thành đối tác</a></div>
+  </div>
+</section>
+
+<!-- ============ SWEDEN BAND ============ -->
+<section class="sweden-band">
+  <div class="container sweden-inner reveal">
+    <p class="eyebrow light" data-en="Based in">Có trụ sở tại</p>
+    <h2>Sweden <span>·</span> Việt Nam</h2>
+    <Bi as="p" vi={sweden.text} en={sweden.text_en} />
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section contact" id="contact">
+  <div class="container split contact-split">
+    <div class="contact-info reveal">
+      <p class="eyebrow" data-en="Contact">Liên hệ</p>
+      <h2 data-en="Let's cook up something together">Cùng nhau tạo nên điều mới</h2>
+      <p data-en="Questions about membership, partnerships or events? We'd love to hear from you.">Bạn có câu hỏi về thành viên, hợp tác hay sự kiện? Hãy gửi lời nhắn cho chúng tôi.</p>
+      <ul class="contact-list">
+        {contact.email && <li><span>Email</span><a href={`mailto:${contact.email}`}>{contact.email}</a></li>}
+        {contact.phone && <li><span data-en="Phone">Điện thoại</span><a href={`tel:${contact.phone.replace(/\s/g, '')}`}>{contact.phone}</a></li>}
+        {contact.address && <li><span data-en="Address">Địa chỉ</span><em>{contact.address}</em></li>}
+      </ul>
+    </div>
+    <form class="contact-form reveal" id="contactForm">
+      <label><span data-en="Full name">Họ và tên</span><input type="text" name="name" required></label>
+      <label><span>Email</span><input type="email" name="email" required></label>
+      <label><span data-en="I am a">Tôi là</span>
+        <select name="role">
+          <option data-en="Chef">Đầu bếp</option>
+          <option data-en="Researcher / Educator">Nhà nghiên cứu / Giảng viên</option>
+          <option data-en="F&B business">Doanh nghiệp F&amp;B</option>
+          <option data-en="Food lover">Người yêu ẩm thực</option>
+          <option data-en="Other">Khác</option>
+        </select>
+      </label>
+      <label><span data-en="Message">Lời nhắn</span><textarea name="message" rows="5" required></textarea></label>
+      <button type="submit" class="btn btn-gold" data-en="Send message">Gửi lời nhắn</button>
+      <p class="form-note" id="formNote" hidden></p>
+    </form>
+  </div>
+</section>
+
+</Base>

@@ -1,0 +1,17 @@
+---
+import Bi from './Bi.astro';
+const { post, index = 0 } = Astro.props;
+const d = post.data;
+const date = d.date.toLocaleDateString('vi-VN', { day: '2-digit', month: '2-digit', year: 'numeric' });
+---
+<a class="card post-card reveal" href={`/bai-viet/${post.id}/`}>
+  <div class={`card-media tone-${(index % 3) + 1}`}>
+    {d.cover ? <img src={d.cover} alt="" loading="lazy" /> : <span>News</span>}
+  </div>
+  <div class="card-body">
+    <p class="card-tag">{date}</p>
+    <Bi as="h3" vi={d.title} en={d.title_en} />
+    {d.summary && <Bi as="p" vi={d.summary} en={d.summary_en} />}
+    <span class="text-link" data-en="Read more →">Đọc tiếp →</span>
+  </div>
+</a>

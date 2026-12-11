@@ -1,0 +1,233 @@
+{
+  "hero": {
+    "tagline": "Tradition • Research • Innovation",
+    "title": "Nơi tinh hoa ẩm thực Việt gặp gỡ đổi mới hiện đại",
+    "title_en": "Where Vietnamese culinary heritage meets modern innovation",
+    "subtitle": "Không gian kết nối đầu bếp, chuyên gia ẩm thực, nhà nghiên cứu, giảng viên và doanh nghiệp F&B tại Thụy Điển và Bắc Âu cùng chung tình yêu với ẩm thực Việt Nam.",
+    "subtitle_en": "A home for chefs, food experts, researchers, educators and F&B businesses in Sweden and the Nordics who love Vietnamese cuisine.",
+    "image": ""
+  },
+  "about": {
+    "title": "Gìn giữ hồn cốt, kiến tạo tương lai cho ẩm thực Việt",
+    "title_en": "Preserving the soul, innovating the future of Vietnamese food",
+    "text": "Vietnamese Culinary R&D Club in Sweden là nơi hội tụ những người nấu, nghiên cứu, giảng dạy và lan tỏa ẩm thực Việt. Chúng tôi kết hợp tri thức truyền thống với khoa học thực phẩm, dinh dưỡng và xu hướng hiện đại để đưa ẩm thực Việt Nam vươn xa hơn trên bản đồ thế giới.\n\nTừ Thụy Điển đến khắp Bắc Âu, câu lạc bộ là nhịp cầu giữa Việt Nam và châu Âu: giữa căn bếp, phòng thí nghiệm, giảng đường và doanh nghiệp.",
+    "text_en": "Vietnamese Culinary R&D Club in Sweden brings together people who make, study, teach and share Vietnamese food. We combine traditional knowledge with food science, nutrition and modern trends to carry Vietnamese cuisine further into the world.\n\nFrom Sweden to the wider Nordic region, the club is a bridge between Vietnam and Northern Europe: between kitchens, laboratories, classrooms and businesses.",
+    "image": "/assets/logo.jpg"
+  },
+  "stats": [
+    {
+      "value": "5",
+      "label": "Trụ cột hoạt động",
+      "label_en": "Strategic pillars"
+    },
+    {
+      "value": "7",
+      "label": "Nhóm cộng đồng",
+      "label_en": "Member communities"
+    },
+    {
+      "value": "2",
+      "label": "Khu vực kết nối: Việt Nam & Bắc Âu",
+      "label_en": "Regions connected: Vietnam & the Nordics"
+    },
+    {
+      "value": "∞",
+      "label": "Tình yêu ẩm thực Việt",
+      "label_en": "Love for Vietnamese food"
+    }
+  ],
+  "pillars": [
+    {
+      "title": "Nghiên cứu & bảo tồn",
+      "title_en": "Research & preservation",
+      "text": "Sưu tầm, nghiên cứu, hệ thống hóa các công thức, kỹ thuật chế biến, nguyên liệu và giá trị văn hóa của ẩm thực Việt Nam.",
+      "text_en": "Collecting, researching and systematising recipes, cooking techniques, ingredients and the cultural values of Vietnamese cuisine."
+    },
+    {
+      "title": "Phát triển & đổi mới",
+      "title_en": "Development & innovation",
+      "text": "Kết hợp tri thức ẩm thực truyền thống với khoa học công nghệ thực phẩm, dinh dưỡng và xu hướng ẩm thực hiện đại.",
+      "text_en": "Combining traditional culinary knowledge with food science and technology, nutrition and modern food trends."
+    },
+    {
+      "title": "Đào tạo & chia sẻ tri thức",
+      "title_en": "Training & knowledge sharing",
+      "text": "Tổ chức workshop, masterclass, tọa đàm chuyên đề và các chương trình đào tạo dành cho đầu bếp, người làm nghề và thế hệ trẻ.",
+      "text_en": "Workshops, masterclasses, expert talks and training programmes for chefs, professionals and the young generation."
+    },
+    {
+      "title": "Kết nối chuyên gia & doanh nghiệp",
+      "title_en": "Connecting experts & businesses",
+      "text": "Xây dựng mạng lưới hợp tác giữa đầu bếp, nhà nghiên cứu, trường học, viện nghiên cứu và doanh nghiệp F&B tại Việt Nam và Bắc Âu.",
+      "text_en": "Building a network of chefs, researchers, schools, institutes and F&B businesses across Vietnam and the Nordics."
+    },
+    {
+      "title": "Quảng bá ẩm thực Việt",
+      "title_en": "Promoting Vietnamese cuisine",
+      "text": "Đưa tinh hoa ẩm thực Việt Nam đến gần hơn với cộng đồng quốc tế qua giao lưu, sự kiện văn hóa và hoạt động xúc tiến ẩm thực.",
+      "text_en": "Bringing the best of Vietnamese food to the international community through exchanges, cultural events and culinary promotion."
+    }
+  ],
+  "community": {
+    "title": "Một bàn tiệc chung cho những ai yêu ẩm thực Việt",
+    "title_en": "A shared table for everyone who loves Vietnamese food",
+    "lead": "Dù bạn đứng bếp, làm nghiên cứu, giảng dạy hay kinh doanh, nơi đây luôn có một chỗ dành cho bạn.",
+    "lead_en": "Whether you cook, research, teach or run a business, there is a seat for you here.",
+    "groups": [
+      {
+        "name": "Đầu bếp",
+        "name_en": "Chefs"
+      },
+      {
+        "name": "Chuyên gia ẩm thực",
+        "name_en": "Culinary experts"
+      },
+      {
+        "name": "Nhà nghiên cứu",
+        "name_en": "Researchers"
+      },
+      {
+        "name": "Giảng viên",
+        "name_en": "Educators"
+      },
+      {
+        "name": "Doanh nghiệp F&B",
+        "name_en": "F&B businesses"
+      },
+      {
+        "name": "Người làm trong ngành thực phẩm",
+        "name_en": "Food industry professionals"
+      },
+      {
+        "name": "Sinh viên & thế hệ trẻ",
+        "name_en": "Students & young talent"
+      },
+      {
+        "name": "Người yêu ẩm thực Việt",
+        "name_en": "Vietnamese food lovers"
+      }
+    ]
+  },
+  "activities": [
+    {
+      "label": "Workshop",
+      "tag": "Thực hành",
+      "tag_en": "Hands-on",
+      "title": "Workshop & Masterclass",
+      "title_en": "Workshops & Masterclasses",
+      "text": "Buổi thực hành cùng các đầu bếp giàu kinh nghiệm: từ nồi nước dùng, nước chấm lên men đến nghệ thuật trình bày hiện đại.",
+      "text_en": "Hands-on sessions with experienced chefs: from master broths and fermented sauces to modern plating.",
+      "image": ""
+    },
+    {
+      "label": "Talks",
+      "tag": "Tri thức",
+      "tag_en": "Knowledge",
+      "title": "Tọa đàm chuyên đề",
+      "title_en": "Expert talks & research forums",
+      "text": "Diễn đàn về khoa học thực phẩm, dinh dưỡng, nguồn nguyên liệu tại Bắc Âu và lịch sử văn hóa của các món ăn Việt.",
+      "text_en": "Forums on food science, nutrition, ingredient sourcing in the Nordics and the cultural history of Vietnamese dishes.",
+      "image": ""
+    },
+    {
+      "label": "Festival",
+      "tag": "Văn hóa",
+      "tag_en": "Culture",
+      "title": "Sự kiện giao lưu văn hóa",
+      "title_en": "Cultural & culinary events",
+      "text": "Lễ hội ẩm thực, pop-up dinner và chương trình giao lưu giới thiệu hương vị Việt đến bạn bè Thụy Điển và quốc tế.",
+      "text_en": "Food festivals, pop-up dinners and exchange programmes that introduce Vietnamese flavours to Swedish and international audiences.",
+      "image": ""
+    }
+  ],
+  "why": {
+    "title": "Vì sao nên tham gia?",
+    "title_en": "Why join the club?",
+    "intro": "Câu lạc bộ chào đón cá nhân và tổ chức có chung niềm đam mê với ẩm thực Việt Nam.",
+    "intro_en": "Membership is open to individuals and organisations who share our passion for Vietnamese cuisine.",
+    "items": [
+      {
+        "text": "Gia nhập mạng lưới chuyên môn gồm đầu bếp, nhà nghiên cứu và doanh nghiệp F&B tại Thụy Điển và Việt Nam.",
+        "text_en": "Join a professional network of chefs, researchers and F&B leaders in Sweden and Vietnam."
+      },
+      {
+        "text": "Ưu tiên tham gia workshop, masterclass và các buổi tọa đàm chuyên đề.",
+        "text_en": "Priority access to workshops, masterclasses and expert talks."
+      },
+      {
+        "text": "Cùng tham gia các dự án nghiên cứu và phát triển sản phẩm mới.",
+        "text_en": "Take part in research projects and new product development."
+      },
+      {
+        "text": "Giới thiệu tay nghề và sản phẩm tại các sự kiện văn hóa, xúc tiến ẩm thực.",
+        "text_en": "Showcase your work at cultural events and culinary promotions."
+      },
+      {
+        "text": "Góp phần gìn giữ và trao truyền di sản ẩm thực Việt cho thế hệ sau.",
+        "text_en": "Help preserve and pass on Vietnamese culinary heritage to the next generation."
+      }
+    ]
+  },
+  "gallery": [
+    {
+      "name": "Phở",
+      "image": ""
+    },
+    {
+      "name": "Bánh mì",
+      "image": ""
+    },
+    {
+      "name": "Gỏi cuốn",
+      "image": ""
+    },
+    {
+      "name": "Bún chả",
+      "image": ""
+    },
+    {
+      "name": "Cà phê",
+      "image": ""
+    },
+    {
+      "name": "Chè",
+      "image": ""
+    },
+    {
+      "name": "Bánh xèo",
+      "image": ""
+    }
+  ],
+  "partners": [
+    {
+      "title": "Trường học & viện nghiên cứu",
+      "title_en": "Schools & research institutes",
+      "text": "Hợp tác nghiên cứu, xây dựng giáo trình và trao đổi sinh viên về khoa học thực phẩm và ẩm thực.",
+      "text_en": "Joint research, curricula and student exchanges in food science and gastronomy."
+    },
+    {
+      "title": "Doanh nghiệp F&B",
+      "title_en": "F&B businesses",
+      "text": "Phát triển sản phẩm, tư vấn thực đơn, nguồn nguyên liệu và mở rộng thị trường Việt Nam – Bắc Âu.",
+      "text_en": "Product development, menu consulting, sourcing and market entry between Vietnam and the Nordics."
+    },
+    {
+      "title": "Tổ chức văn hóa",
+      "title_en": "Cultural organisations",
+      "text": "Đồng tổ chức lễ hội, triển lãm và sự kiện tôn vinh văn hóa Việt Nam.",
+      "text_en": "Co-hosting festivals, exhibitions and events that celebrate Vietnamese culture."
+    }
+  ],
+  "sweden": {
+    "text": "Bắt rễ từ truyền thống Việt, vươn mình trên đất Bắc Âu.",
+    "text_en": "Rooted in Vietnamese tradition, growing in Nordic soil."
+  },
+  "contact": {
+    "email": "hello@example.com",
+    "phone": "+46 00 000 00 00",
+    "address": "Stockholm, Sweden",
+    "facebook": "",
+    "instagram": "",
+    "linkedin": ""
+  }
+}

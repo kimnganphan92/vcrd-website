@@ -1,0 +1,106 @@
+---
+import home from '../content/site/home.json';
+
+interface Props {
+  title?: string;
+  description?: string;
+  image?: string;
+  solidHeader?: boolean;
+}
+const {
+  title = 'Vietnamese Culinary R&D Club · Sweden',
+  description = home.hero.subtitle,
+  image = '/assets/logo.jpg',
+  solidHeader = false,
+} = Astro.props;
+const c = home.contact;
+const ogImage = new URL(image, Astro.site).href;
+const nav = [
+  ['/#about', 'Giới thiệu', 'About'],
+  ['/#mission', 'Sứ mệnh', 'Mission'],
+  ['/#activities', 'Hoạt động', 'Activities'],
+  ['/bai-viet/', 'Bài viết', 'News'],
+  ['/#partners', 'Đối tác', 'Partners'],
+  ['/#contact', 'Liên hệ', 'Contact'],
+];
+---
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{title}</title>
+  <meta name="description" content={description}>
+  <meta property="og:title" content={title}>
+  <meta property="og:description" content={description}>
+  <meta property="og:image" content={ogImage}>
+  <meta property="og:type" content="website">
+  <link rel="icon" href="/assets/logo.jpg">
+  <!-- Google Search Console: dán thẻ xác minh vào đây -->
+  <!-- Google Analytics / công cụ thống kê: dán mã vào đây -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<header class="site-header" id="top" data-solid={solidHeader ? 'true' : undefined}>
+  <div class="container header-inner">
+    <a href="/" class="brand">
+      <img src="/assets/logo.jpg" alt="Vietnamese Culinary R&D Club logo">
+      <span class="brand-text">
+        <strong>Vietnamese Culinary</strong>
+        <small>R&amp;D Club · Sweden</small>
+      </span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      {nav.map(([href, vi, en]) => <a href={href} data-en={en}>{vi}</a>)}
+    </nav>
+    <div class="header-actions">
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" data-lang="vi" class="active">VI</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+      <a href="/#join" class="btn btn-gold btn-sm" data-en="Join us">Tham gia</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<slot />
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <img src="/assets/logo.jpg" alt="">
+      <p><strong>Vietnamese Culinary R&amp;D Club</strong><br>Sweden</p>
+      <p class="muted">Tradition meets Innovation</p>
+    </div>
+    <div>
+      <h4 data-en="Navigate">Điều hướng</h4>
+      {nav.slice(0, 5).map(([href, vi, en]) => <a href={href} data-en={en}>{vi}</a>)}
+    </div>
+    <div>
+      <h4 data-en="Contact">Liên hệ</h4>
+      {c.email && <a href={`mailto:${c.email}`}>{c.email}</a>}
+      {c.phone && <a href={`tel:${c.phone.replace(/\s/g, '')}`}>{c.phone}</a>}
+      {c.address && <span>{c.address}</span>}
+    </div>
+    <div>
+      <h4 data-en="Follow">Theo dõi</h4>
+      {c.facebook && <a href={c.facebook} target="_blank" rel="noopener">Facebook</a>}
+      {c.instagram && <a href={c.instagram} target="_blank" rel="noopener">Instagram</a>}
+      {c.linkedin && <a href={c.linkedin} target="_blank" rel="noopener">LinkedIn</a>}
+      {!c.facebook && !c.instagram && !c.linkedin && <span data-en="Coming soon">Sắp ra mắt</span>}
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© {new Date().getFullYear()} Vietnamese Culinary R&amp;D Club in Sweden.</p>
+    <a href="#top" data-en="Back to top ↑">Lên đầu trang ↑</a>
+  </div>
+</footer>
+
+<script is:inline src="/script.js"></script>
+</body>
+</html>

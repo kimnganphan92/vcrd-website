@@ -1,0 +1,6 @@
+---
+// Chữ song ngữ ngắn (một dòng): hiện tiếng Việt, nút EN đổi sang data-en.
+// Nếu thiếu bản tiếng Anh thì giữ tiếng Việt.
+const { as: Tag = 'span', vi = '', en = '', ...rest } = Astro.props;
+---
+<Tag data-en={en || vi} {...rest}>{vi}</Tag>

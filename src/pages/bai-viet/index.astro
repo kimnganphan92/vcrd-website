@@ -1,0 +1,24 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostCard from '../../components/PostCard.astro';
+import { getCollection } from 'astro:content';
+
+const posts = (await getCollection('posts', ({ data }) => !data.draft))
+  .sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+---
+<Base title="Bài viết · Vietnamese Culinary R&D Club" solidHeader>
+  <section class="section page-top">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow" data-en="News">Bài viết</p>
+        <h1 class="page-title" data-en="Stories, research &amp; events">Câu chuyện, nghiên cứu &amp; sự kiện</h1>
+        <div class="divider"><span></span></div>
+      </div>
+      {posts.length ? (
+        <div class="cards">{posts.map((post, i) => <PostCard post={post} index={i} />)}</div>
+      ) : (
+        <p class="center" data-en="No posts yet.">Chưa có bài viết nào.</p>
+      )}
+    </div>
+  </section>
+</Base>

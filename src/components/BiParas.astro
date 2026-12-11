@@ -1,0 +1,15 @@
+---
+// Đoạn văn song ngữ nhiều đoạn (cách nhau bằng một dòng trống).
+const { vi = '', en = '' } = Astro.props;
+const split = (s: string) => s.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean);
+const viParas = split(vi);
+const enParas = split(en);
+---
+{enParas.length ? (
+  <>
+    <div data-only="vi">{viParas.map((p) => <p>{p}</p>)}</div>
+    <div data-only="en">{enParas.map((p) => <p>{p}</p>)}</div>
+  </>
+) : (
+  <div>{viParas.map((p) => <p>{p}</p>)}</div>
+)}
