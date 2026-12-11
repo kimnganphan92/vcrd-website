@@ -16,7 +16,7 @@ backend:
 local_backend: true
 
 locale: vi
-site_url: https://example.com
+site_url: https://vietculinary.se
 logo_url: /assets/logo.jpg
 
 media_folder: public/uploads

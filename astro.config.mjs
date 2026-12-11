@@ -1,6 +1,6 @@
 import { defineConfig } from 'astro/config';
 
-// TODO: đổi thành tên miền thật khi có
+// Tên miền chính của website
 export default defineConfig({
-  site: 'https://example.com',
+  site: 'https://vietculinary.se',
 });
