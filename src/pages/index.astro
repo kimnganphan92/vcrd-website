@@ -224,16 +224,20 @@ const roman = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
         {contact.address && <li><span data-en="Address">Địa chỉ</span><em>{contact.address}</em></li>}
       </ul>
     </div>
-    <form class="contact-form reveal" id="contactForm">
+    <!-- Netlify Forms: tin nhắn lưu trong Netlify (mục Forms) và gửi email thông báo -->
+    <form class="contact-form reveal" id="contactForm" name="lien-he" method="POST"
+          data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="lien-he">
+      <p class="hp-field" aria-hidden="true"><label>Bỏ trống ô này <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
       <label><span data-en="Full name">Họ và tên</span><input type="text" name="name" required></label>
       <label><span>Email</span><input type="email" name="email" required></label>
       <label><span data-en="I am a">Tôi là</span>
         <select name="role">
-          <option data-en="Chef">Đầu bếp</option>
-          <option data-en="Researcher / Educator">Nhà nghiên cứu / Giảng viên</option>
-          <option data-en="F&B business">Doanh nghiệp F&amp;B</option>
-          <option data-en="Food lover">Người yêu ẩm thực</option>
-          <option data-en="Other">Khác</option>
+          <option value="Đầu bếp" data-en="Chef">Đầu bếp</option>
+          <option value="Nhà nghiên cứu / Giảng viên" data-en="Researcher / Educator">Nhà nghiên cứu / Giảng viên</option>
+          <option value="Doanh nghiệp F&B" data-en="F&B business">Doanh nghiệp F&amp;B</option>
+          <option value="Người yêu ẩm thực" data-en="Food lover">Người yêu ẩm thực</option>
+          <option value="Khác" data-en="Other">Khác</option>
         </select>
       </label>
       <label><span data-en="Message">Lời nhắn</span><textarea name="message" rows="5" required></textarea></label>
