@@ -26,7 +26,7 @@ summary_en: >-
 
   This significant milestone opens up opportunities to strengthen ties within the Vietnamese business community in Sweden and across Europe, while fostering collaboration, research, innovation, and development within the culinary and F&B sectors.
 body_en: >-
-  **Connecting Resources – Expanding Opportunities**
+  ### **Connecting Resources – Expanding Opportunities**
 
 
   This partnership aims to leverage the respective strengths of each organization, linking a network of businesses with professional expertise and practical experience in the culinary sector.
@@ -50,7 +50,7 @@ body_en: >-
   Fostering Integration: Bridging traditional Vietnamese values ​​with the trends and demands of the international market.
 
 
-  **Where Business Meets Culinary Expertise**
+  ### **Where Business Meets Culinary Expertise**
 
 
   Cuisine is not merely a cultural domain; it is also an economic sector with the potential to bridge commerce, tourism, services, and investment.
@@ -62,7 +62,7 @@ body_en: >-
   This also presents an opportunity to integrate traditional culinary values ​​with modern management mindsets, professional research methodologies, and development strategies tailored to the international market.
 
 
-  **Creating Sustainable Value Together**
+  ### **Creating Sustainable Value Together**
 
 
   The Vietnamese Culinary R&D Club Sweden believes that the true measure of collaboration lies not just in formal announcements, but in the tangible value generated through ongoing partnership, the sharing of knowledge, and collective action.
