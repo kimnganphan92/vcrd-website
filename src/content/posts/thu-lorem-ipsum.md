@@ -4,7 +4,7 @@ title: DẤU MỐC HỢP TÁC VÀ KẾT NỐI – THÚC ĐẨY GIÁ TRỊ ẨM T
 title_en: A MILESTONE FOR COLLABORATION AND CONNECTION – PROMOTING THE VALUE OF
   VIETNAMESE CUISINE IN SWEDEN AND EUROPE
 date: 2026-12-29T13:45
-cover: /uploads/partnership.jpg
+cover: /uploads/clb-nghien-cuu-phat-trien-am-thuc-viet-tai-thuy-dien-hop-tac-voi-hiep-hoi-doanh-nghiep-viet-nam-tai-thuy-dien.jpeg
 summary: >-
   Trong hành trình phát triển và hội nhập quốc tế, sự kết nối giữa các tổ chức,
   cộng đồng doanh nghiệp và những người làm chuyên môn đóng vai trò quan trọng
