@@ -69,7 +69,7 @@ body_en: >-
 
 
   We deeply value this connection and look forward to working alongside the Vietnamese Business Association in Sweden to launch new initiatives, activities, and practical opportunities for collaboration in the future.
-draft: false
+draft: true
 ---
 ## Kết nối nguồn lực – Mở rộng cơ hội
 
